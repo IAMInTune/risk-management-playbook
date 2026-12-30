@@ -9,6 +9,7 @@ It assumes you already have a security program and strategy. Use it to refine wh
 **In this project:**
 
 - [Risk terms in plain language](RISK_TERMS.md): start here, so everyone means the same thing
+- [Risk register template](risk_register_template.csv): download it and replace the example row
 - [Build a culture of reporting](REPORTING_CULTURE.md): the section I promised when I first shared this playbook
 - [How to contribute](CONTRIBUTING.md): add your ideas and lessons
 
@@ -24,13 +25,7 @@ It assumes you already have a security program and strategy. Use it to refine wh
 
 ## 1. Why a risk management program is essential
 
-A well-run program helps you:
-
-- Protect critical assets and reduce losses
-- Meet laws, regulations and industry standards
-- Make better decisions and recover faster
-- Earn customer trust and protect your reputation
-- Innovate and grow safely
+Every company takes risks. A good program makes sure you choose them on purpose, instead of finding out about them after something goes wrong.
 
 ## 2. Steps to build a risk management program
 
@@ -67,7 +62,7 @@ To mitigate a risk, use a mix of controls, clear policies and training. Write th
 - Pick a tool your team will really use. A spreadsheet that's current beats a platform that isn't.
 - Define how a risk gets reported, reviewed, assigned and closed.
 
-Keep these in your risk register:
+Keep these in your risk register. The [template](risk_register_template.csv) has them ready to fill in:
 
 | Field | Why it matters |
 | --- | --- |
@@ -189,7 +184,6 @@ A score is a judgment call, not a measurement. For your biggest risks, try estim
 - **AI:** wrong answers, data leaks and tools nobody approved. See my [AI governance guide](https://github.com/IAMInTune/ai-governance-guide).
 - **Vendors and supply chain:** know who you depend on. See my [third-party risk framework](https://github.com/IAMInTune/third-party-risk-framework).
 - **Cybersecurity:** keep watching for new threats and weak spots.
-- **Environmental, social and governance (ESG):** include these where they affect your business, customers or reporting duties.
 
 ## 6. Choose a framework
 
@@ -226,9 +220,28 @@ These are examples, not endorsements. Checked December 2026. Names and features 
 - Share dashboards, so everyone sees the same picture.
 - Train people. A tool nobody understands is a cost, not a control.
 
+## Start in 90 days
+
+| When | Do this | You'll have |
+| --- | --- | --- |
+| Days 1 to 30 | Agree on terms, the rating scale and risk appetite. Ask each team for its top three worries. | One shared language and a first list |
+| Days 31 to 60 | Write each worry as a risk scenario. Score it, name an owner and choose a treatment. | A working risk register |
+| Days 61 to 90 | Take the top five to leaders. Get decisions, start the work and set the next review. | Funded plans and a regular meeting |
+
+Start with 10 to 20 risks. A short list people act on beats a long one nobody reads.
+
 ## See it in action
 
 My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) applies this thinking to a fictional company, with a full risk register, a heat map and a plan for leaders.
+
+## Sources
+
+- Smartsheet: [Ultimate Guide to Enterprise Risk Management](https://www.smartsheet.com/enterprise-risk-management-guide) and [ERM Implementation](https://www.smartsheet.com/content/implementing-enterprise-risk-management)
+- Riskonnect: [6 Risk Management Best Practices](https://riskonnect.com/risk-management-information-systems/6-risk-management-best-practices-to-elevate-your-program/)
+- ZenGRC: [5 Best Practices for Risk Management](https://www.zengrc.com/blog/5-best-practices-for-risk-management/)
+- Risk Management Magazine: [10 Tips for an Effective ERM Program](https://www.rmmagazine.com/articles/article/2024/05/02/10-tips-for-developing-an-effective-erm-program)
+- Aragon Research: [6 Emerging Risk Management Trends in 2024](https://aragonresearch.com/6-emerging-risk-management-trends-in-2024/)
+- Splunk: [Top Risk Management Frameworks](https://www.splunk.com/en_us/blog/learn/risk-management-frameworks.html)
 
 ## What changed since 2024
 
@@ -240,14 +253,7 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 | A guide to reporting culture | I promised it, and it's the part tools can't fix |
 | Updated frameworks and tools | NIST has released new versions, and the tools market has moved on |
 
-## Sources
-
-- Smartsheet: [Ultimate Guide to Enterprise Risk Management](https://www.smartsheet.com/enterprise-risk-management-guide) and [ERM Implementation](https://www.smartsheet.com/content/implementing-enterprise-risk-management)
-- Riskonnect: [6 Risk Management Best Practices](https://riskonnect.com/risk-management-information-systems/6-risk-management-best-practices-to-elevate-your-program/)
-- ZenGRC: [5 Best Practices for Risk Management](https://www.zengrc.com/blog/5-best-practices-for-risk-management/)
-- Risk Management Magazine: [10 Tips for an Effective ERM Program](https://www.rmmagazine.com/articles/article/2024/05/02/10-tips-for-developing-an-effective-erm-program)
-- Aragon Research: [6 Emerging Risk Management Trends in 2024](https://aragonresearch.com/6-emerging-risk-management-trends-in-2024/)
-- Splunk: [Top Risk Management Frameworks](https://www.splunk.com/en_us/blog/learn/risk-management-frameworks.html)
+---
 
 Scoring and risk terms follow [Vanta's risk scoring guide](https://help.vanta.com/en/articles/15089318-risk-scoring), so the playbook is easy to use with its risk register. This project isn't affiliated with Vanta.
 
