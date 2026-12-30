@@ -23,6 +23,27 @@ It assumes you already have a security program and strategy. Use it to refine wh
 | [6. Frameworks](#6-choose-a-framework) | Which standard fits? |
 | [7. Tools and teamwork](#7-tools-and-teamwork) | How do teams work together? |
 
+## A risk most companies will recognize
+
+Someone leaves on a Friday. Their email and laptop are shut off that day. Three months later, an access review finds they can still sign in to one app that a team bought by itself. IT never knew it existed.
+
+Nobody did anything wrong on purpose. The process had a gap.
+
+**The risk scenario:** because some apps aren't connected to single sign-on, a former employee could still reach company data.
+
+| Step | What it looks like |
+| --- | --- |
+| Inherent risk | 4 x 4 = 16, high |
+| Controls today | A checklist when people leave |
+| Residual risk | 3 x 4 = 12, medium |
+| Treatment | Mitigate |
+| Treatment plan | Find every app, connect the important ones to single sign-on, and review access every quarter |
+| Target risk | 2 x 4 = 8, medium |
+
+**The lesson:** the fix isn't blaming the person who forgot. It's making the right thing happen without anyone having to remember.
+
+To find gaps like this one, try my [access review tool](https://github.com/IAMInTune/enterprise-access-review).
+
 ## 1. Why a risk management program is essential
 
 Every company takes risks. A good program makes sure you choose them on purpose, instead of finding out about them after something goes wrong.
@@ -258,3 +279,5 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 Scoring and risk terms follow [Vanta's risk scoring guide](https://help.vanta.com/en/articles/15089318-risk-scoring), so the playbook is easy to use with its risk register. This project isn't affiliated with Vanta.
 
 This is general guidance. Adapt it to your organization.
+
+Free to use, share and adapt with credit to Katie Greathouse, under the [Creative Commons Attribution 4.0 license](LICENSE.md).
