@@ -1,0 +1,204 @@
+# Risk Management Playbook
+
+By Katie Greathouse. First published December 16, 2024. Updated December 2026.
+
+This playbook draws on years spent analyzing risks, working through changing challenges and helping to protect organizations. It started as a school project where I was asked to prioritize a list of risks. Before I could rank anything, I needed the program behind the ranking. What began as a classroom exercise grew into a practical guide, which I now share here.
+
+It assumes you already have a security program and strategy. Use it to refine what you have, bring teams together and rank risks in a way that supports the business.
+
+**In this project:**
+
+- [Build a culture of reporting](REPORTING_CULTURE.md): the section I promised when I first shared this playbook
+- [How to contribute](CONTRIBUTING.md): add your ideas and lessons
+
+| Section | What it answers |
+| --- | --- |
+| [1. Why it matters](#1-why-a-risk-management-program-is-essential) | What do we get from this? |
+| [2. Build the program](#2-steps-to-build-a-risk-management-program) | What are the steps? |
+| [3. Audience and reporting](#3-who-needs-to-see-the-risks) | Who needs to know what? |
+| [4. Transparency](#4-transparency-in-risk-management) | How open should we be? |
+| [5. Prioritizing](#5-prioritize-risks) | What do we fix first? |
+| [6. Frameworks](#6-choose-a-framework) | Which standard fits? |
+| [7. Tools and teamwork](#7-tools-and-teamwork) | How do teams work together? |
+
+## 1. Why a risk management program is essential
+
+A well-run program helps you:
+
+- Protect critical assets and reduce losses
+- Meet laws, regulations and industry standards
+- Make better decisions and recover faster
+- Earn customer trust and protect your reputation
+- Innovate and grow safely
+
+## 2. Steps to build a risk management program
+
+### Step 1: Define the scope and goals
+
+- Tie the program to business goals, such as financial stability, efficiency or compliance.
+- Choose focus areas, such as cybersecurity, compliance, operations, vendors and AI.
+- **Agree on risk appetite:** how much risk leaders will accept to reach those goals. Write it down. Without it, every risk is an argument.
+
+### Step 2: Identify and rank risks
+
+- **Asset inventory:** list what matters most, such as customer data, intellectual property and key systems.
+- **Threat analysis:** ask what could go wrong, such as cyberattacks, natural disasters or new regulations.
+- **Vulnerability assessment:** look for weak spots in processes, systems and controls.
+- **Risk scoring:** rate how likely each risk is and how much it would hurt.
+
+Write each risk as a sentence: **"Because of** [cause]**,** [event] **could happen, which would** [impact]**."** "Phishing" is a topic. "Because some staff still use text-message codes, a phishing attack could expose customer data" is a risk someone can act on.
+
+### Step 3: Decide what to do
+
+Every risk gets one of four answers:
+
+| Choice | Meaning | Example |
+| --- | --- | --- |
+| Reduce | Add controls to make it less likely or less harmful | Require multi-factor authentication |
+| Avoid | Stop the activity | Don't collect data you don't need |
+| Share | Move part of the cost to someone else | Insurance or contract terms |
+| Accept | Live with it, on purpose | A leader signs off, with a review date |
+
+To reduce a risk, use a mix of controls, clear policies and training. **An accepted risk with no name and no date isn't accepted. It's ignored.**
+
+### Step 4: Set up tools and processes
+
+- Pick a tool your team will really use. A spreadsheet that's current beats a platform that isn't.
+- Define how a risk gets reported, reviewed, assigned and closed.
+
+Keep these in your risk register:
+
+| Field | Why it matters |
+| --- | --- |
+| Risk statement | Everyone understands the same thing |
+| Owner | One person, not a team |
+| Score before and after controls | Shows whether your controls are helping |
+| Decision and plan | Reduce, avoid, share or accept |
+| Due date and next review | Keeps it moving |
+
+### Step 5: Monitor and review
+
+- **Watch continuously** with dashboards, vulnerability scans and security monitoring.
+- **Review regularly** to check that the program works and the register is current.
+- **Practice** with incident simulations.
+- **Lower a score only when a control is working,** not when it's planned.
+
+### Step 6: Communicate
+
+- Give executives a short summary and the decisions you need from them.
+- Give operating teams the detail they need to act.
+- Use dashboards and alerts to keep people informed between meetings.
+
+## 3. Who needs to see the risks
+
+| Audience | Their role | What they see |
+| --- | --- | --- |
+| Executive leadership | Oversee risk and make big decisions | Top risks, business impact and decisions needed |
+| Risk and compliance | Run the register and drive the work | Everything |
+| IT and security | Fix technical risks and weak spots | Risks to systems, data and infrastructure |
+| Legal and regulatory | Manage legal and compliance risks | Risks tied to laws and contracts |
+| Business units | Spot and manage risks in their own work | Risks that affect their area |
+
+### How often to update
+
+| Risk level | Update |
+| --- | --- |
+| High | Weekly, or as things change |
+| Medium and low | Monthly or quarterly |
+
+Use dashboards, regular risk meetings and a short summary written for each audience.
+
+## 4. Transparency in risk management
+
+| Benefits | Downsides |
+| --- | --- |
+| **Teamwork:** people solve problems together | **Overload:** too much detail hides what matters |
+| **Better decisions:** people know the risks they're taking | **Exposure:** sensitive weaknesses can leak |
+| **Accountability:** everyone knows who owns what | **Slow decisions:** too many people in the room |
+
+**Find the balance:**
+
+- **Role-based access:** people see the risks that relate to their work.
+- **Layered reporting:** summaries for leaders, detail for the teams doing the work.
+- **Confidentiality:** protect details an attacker could use.
+
+Transparency also has to flow **up**. If people are afraid to report bad news, your register only shows what's comfortable. That's why I added a guide to [building a culture of reporting](REPORTING_CULTURE.md).
+
+## 5. Prioritize risks
+
+### Use a risk matrix
+
+| | Low impact | High impact |
+| --- | --- | --- |
+| **High likelihood** | Put preventive measures in place | Act now, with dedicated resources |
+| **Low likelihood** | Document and review from time to time | Watch it and have a backup plan |
+
+When two risks land in the same box, ask:
+
+1. Which one breaks a promise to a customer or a law?
+2. Which one gets worse if we wait?
+3. Which one can we fix quickly?
+
+A matrix is a judgment call, not a measurement. For your biggest risks, try estimating the loss in dollars. It changes the conversation with leaders.
+
+### Watch what's changing
+
+- **AI:** wrong answers, data leaks and tools nobody approved. See my [AI governance guide](https://github.com/IAMInTune/ai-governance-guide).
+- **Vendors and supply chain:** know who you depend on. See my [third-party risk framework](https://github.com/IAMInTune/third-party-risk-framework).
+- **Cybersecurity:** keep watching for new threats and weak spots.
+- **Environmental, social and governance (ESG):** include these where they affect your business, customers or reporting duties.
+
+## 6. Choose a framework
+
+| Framework | Best for |
+| --- | --- |
+| [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) | Organizing cybersecurity risk |
+| [NIST IR 8286 Rev. 1](https://csrc.nist.gov/pubs/ir/8286/r1/final) | Connecting cybersecurity risk to business risk |
+| ISO 31000 | A general approach to any kind of risk |
+| COSO ERM | Linking risk to strategy and performance |
+| COBIT | Aligning IT governance with the business |
+| FAIR | Estimating risk in dollars |
+| [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | AI risk |
+
+Pick one to organize your program. Borrow from the others when you need them.
+
+## 7. Tools and teamwork
+
+| Tool type | Examples | What it's good for |
+| --- | --- | --- |
+| GRC platforms | ZenGRC, Riskonnect | One place for risks, controls and reports |
+| Security monitoring | Splunk, Snowflake | Spotting threats and speeding up response |
+| Dashboards | Power BI, Tableau, Snowsight | Showing trends in a way leaders can use |
+| Team chat | Slack, Microsoft Teams | Quick answers during reviews and incidents |
+| Project tracking | Jira, Trello | Making sure fixes get done |
+
+**Make them work across teams:**
+
+- Connect them to systems that teams already use.
+- Use the same templates and scoring everywhere.
+- Share dashboards, so everyone sees the same picture.
+- Train people. A tool nobody understands is a cost, not a control.
+
+## See it in action
+
+My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) applies this thinking to a fictional company, with a full risk register, a heat map and a plan for leaders.
+
+## What changed since 2024
+
+| Added | Why |
+| --- | --- |
+| Risk appetite, risk statements and four response choices | The first version explained how to rank risks, but not how to decide |
+| AI risk | It's now part of most companies' daily work |
+| A guide to reporting culture | I promised it, and it's the part tools can't fix |
+| Updated frameworks | NIST has released new versions |
+
+## Sources
+
+- Smartsheet: [Ultimate Guide to Enterprise Risk Management](https://www.smartsheet.com/enterprise-risk-management-guide) and [ERM Implementation](https://www.smartsheet.com/content/implementing-enterprise-risk-management)
+- Riskonnect: [6 Risk Management Best Practices](https://riskonnect.com/risk-management-information-systems/6-risk-management-best-practices-to-elevate-your-program/)
+- ZenGRC: [5 Best Practices for Risk Management](https://www.zengrc.com/blog/5-best-practices-for-risk-management/)
+- Risk Management Magazine: [10 Tips for an Effective ERM Program](https://www.rmmagazine.com/articles/article/2024/05/02/10-tips-for-developing-an-effective-erm-program)
+- Aragon Research: [6 Emerging Risk Management Trends in 2024](https://aragonresearch.com/6-emerging-risk-management-trends-in-2024/)
+- Splunk: [Top Risk Management Frameworks](https://www.splunk.com/en_us/blog/learn/risk-management-frameworks.html)
+
+This is general guidance. Adapt it to your organization.
