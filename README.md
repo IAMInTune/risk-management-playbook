@@ -47,20 +47,20 @@ A well-run program helps you:
 - **Vulnerability assessment:** look for weak spots in processes, systems and controls.
 - **Risk scoring:** rate how likely each risk is and how much it would hurt, using the [rating scale](#rate-each-risk).
 
-Write each risk as a sentence: **"Because of** [cause]**,** [event] **could happen, which would** [impact]**."** "Phishing" is a topic. "Because some staff still use text-message codes, a phishing attack could expose customer data" is a risk someone can act on.
+Write each risk as a **risk scenario**, one clear sentence: **"Because of** [cause]**,** [event] **could happen, which would** [impact]**."** "Phishing" is a topic. "Because some staff still use text-message codes, a phishing attack could expose customer data" is a risk scenario someone can act on.
 
-### Step 3: Decide what to do
+### Step 3: Choose a treatment
 
-Every risk gets one of four answers:
+Every risk gets one of four treatments:
 
-| Choice | Meaning | Example |
+| Treatment | Meaning | Example |
 | --- | --- | --- |
-| Reduce | Add controls to make it less likely or less harmful | Require multi-factor authentication |
+| Mitigate | Add controls to make it less likely or less harmful | Require multi-factor authentication |
 | Avoid | Stop the activity | Don't collect data you don't need |
-| Share | Move part of the cost to someone else | Insurance or contract terms |
+| Transfer | Shift part of the risk to someone else | Insurance or contract terms |
 | Accept | Live with it, on purpose | A leader signs off, with a review date |
 
-To reduce a risk, use a mix of controls, clear policies and training. **An accepted risk with no name and no date isn't accepted. It's ignored.**
+To mitigate a risk, use a mix of controls, clear policies and training. Write the steps, owner and due date in a **treatment plan**. **An accepted risk with no name and no date isn't accepted. It's ignored.**
 
 ### Step 4: Set up tools and processes
 
@@ -71,10 +71,14 @@ Keep these in your risk register:
 
 | Field | Why it matters |
 | --- | --- |
-| Risk statement | Everyone understands the same thing |
+| Risk ID | Lets everyone point to the same risk |
+| Risk scenario | Everyone understands the same thing |
+| Category | Groups similar risks, such as access or vendors |
 | Owner | One person, not a team |
-| Score before and after controls | Shows whether your controls are helping |
-| Decision and plan | Reduce, avoid, share or accept |
+| Inherent and residual risk | Shows whether your controls are helping |
+| Target risk | Shows where you'll be when the plan is done |
+| Treatment and treatment plan | Mitigate, transfer, avoid or accept, and the steps to get there |
+| Controls and tasks | Connects the risk to the work |
 | Due date and next review | Keeps it moving |
 
 ### Step 5: Monitor and review
@@ -82,7 +86,7 @@ Keep these in your risk register:
 - **Watch continuously** with dashboards, vulnerability scans and security monitoring.
 - **Review regularly** to check that the program works and the register is current.
 - **Practice** with incident simulations.
-- **Lower a score only when a control is working,** not when it's planned.
+- **Lower residual risk only when a control is working.** Planned work belongs in the target score.
 
 ### Step 6: Communicate
 
@@ -160,7 +164,15 @@ The score sets the risk level and who can accept it:
 
 **Example:** a phishing attack that's likely (4) and would do major harm (4) scores 16, which is high. If working controls bring the likelihood down to 3, it scores 12, which is medium.
 
-Score every risk twice: once before controls and once with the controls that work today. The loss limits and approvers are examples, so set your own with your leaders. Money isn't the only harm, either. Raise the impact if people could get hurt, or if you'd break a law or lose customer trust.
+Give each risk up to three scores:
+
+| Score | What it tells you | In the example |
+| --- | --- | --- |
+| Inherent risk | Where you'd be with no controls | 16, high |
+| Residual risk | Where you are now, with working controls | 12, medium |
+| Target risk | Where you'll be when the treatment plan is done | 8, medium |
+
+If you track only two, keep residual and target. The loss limits and approvers are examples, so set your own with your leaders. Money isn't the only harm, either. Raise the impact if people could get hurt, or if you'd break a law or lose customer trust.
 
 ### Break a tie
 
@@ -218,7 +230,7 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 
 | Added | Why |
 | --- | --- |
-| Risk appetite, risk statements and four response choices | The first version explained how to rank risks, but not how to decide |
+| Risk appetite, risk scenarios and four treatments | The first version explained how to rank risks, but not how to decide |
 | A 1 to 5 rating scale and [shared risk terms](RISK_TERMS.md) | Teams need the same numbers and the same words |
 | AI risk | It's now part of most companies' daily work |
 | A guide to reporting culture | I promised it, and it's the part tools can't fix |
@@ -232,5 +244,7 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 - Risk Management Magazine: [10 Tips for an Effective ERM Program](https://www.rmmagazine.com/articles/article/2024/05/02/10-tips-for-developing-an-effective-erm-program)
 - Aragon Research: [6 Emerging Risk Management Trends in 2024](https://aragonresearch.com/6-emerging-risk-management-trends-in-2024/)
 - Splunk: [Top Risk Management Frameworks](https://www.splunk.com/en_us/blog/learn/risk-management-frameworks.html)
+
+Scoring and risk terms follow [Vanta's risk scoring guide](https://help.vanta.com/en/articles/15089318-risk-scoring), so the playbook is easy to use with its risk register. This project isn't affiliated with Vanta.
 
 This is general guidance. Adapt it to your organization.
