@@ -8,6 +8,7 @@ It assumes you already have a security program and strategy. Use it to refine wh
 
 **In this project:**
 
+- [Risk terms in plain language](RISK_TERMS.md): start here, so everyone means the same thing
 - [Build a culture of reporting](REPORTING_CULTURE.md): the section I promised when I first shared this playbook
 - [How to contribute](CONTRIBUTING.md): add your ideas and lessons
 
@@ -44,7 +45,7 @@ A well-run program helps you:
 - **Asset inventory:** list what matters most, such as customer data, intellectual property and key systems.
 - **Threat analysis:** ask what could go wrong, such as cyberattacks, natural disasters or new regulations.
 - **Vulnerability assessment:** look for weak spots in processes, systems and controls.
-- **Risk scoring:** rate how likely each risk is and how much it would hurt.
+- **Risk scoring:** rate how likely each risk is and how much it would hurt, using the [rating scale](#rate-each-risk).
 
 Write each risk as a sentence: **"Because of** [cause]**,** [event] **could happen, which would** [impact]**."** "Phishing" is a topic. "Because some staff still use text-message codes, a phishing attack could expose customer data" is a risk someone can act on.
 
@@ -128,18 +129,48 @@ Transparency also has to flow **up**. If people are afraid to report bad news, y
 
 ### Use a risk matrix
 
+This is the quick version. It works well in a first meeting.
+
 | | Low impact | High impact |
 | --- | --- | --- |
 | **High likelihood** | Put preventive measures in place | Act now, with dedicated resources |
 | **Low likelihood** | Document and review from time to time | Watch it and have a backup plan |
 
-When two risks land in the same box, ask:
+### Rate each risk
+
+Use numbers when you need to compare many risks. Rate likelihood and impact from 1 to 5, then multiply them.
+
+**Risk score = likelihood x impact**
+
+| Rating | Likelihood | Impact | Example loss, as a share of yearly revenue |
+| --- | --- | --- | --- |
+| 5 | Almost certain | Severe | Over 10% |
+| 4 | Likely | Major | 5% to 10% |
+| 3 | Possible | Moderate | 1% to 5% |
+| 2 | Unlikely | Minor | 0.1% to 1% |
+| 1 | Rare | Minimal | Under 0.1% |
+
+The score sets the risk level and who can accept it:
+
+| Score | Risk level | Who can accept it |
+| --- | --- | --- |
+| 15 to 25 | **High** | CEO or board |
+| 5 to 14 | **Medium** | Department head |
+| 1 to 4 | **Low** | Risk owner |
+
+**Example:** a phishing attack that's likely (4) and would do major harm (4) scores 16, which is high. If working controls bring the likelihood down to 3, it scores 12, which is medium.
+
+Score every risk twice: once before controls and once with the controls that work today. The loss limits and approvers are examples, so set your own with your leaders. Money isn't the only harm, either. Raise the impact if people could get hurt, or if you'd break a law or lose customer trust.
+
+### Break a tie
+
+When two risks have the same score, ask:
 
 1. Which one breaks a promise to a customer or a law?
 2. Which one gets worse if we wait?
 3. Which one can we fix quickly?
 
-A matrix is a judgment call, not a measurement. For your biggest risks, try estimating the loss in dollars. It changes the conversation with leaders.
+A score is a judgment call, not a measurement. For your biggest risks, try estimating the loss in dollars. It changes the conversation with leaders.
 
 ### Watch what's changing
 
@@ -188,6 +219,7 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 | Added | Why |
 | --- | --- |
 | Risk appetite, risk statements and four response choices | The first version explained how to rank risks, but not how to decide |
+| A 1 to 5 rating scale and [shared risk terms](RISK_TERMS.md) | Teams need the same numbers and the same words |
 | AI risk | It's now part of most companies' daily work |
 | A guide to reporting culture | I promised it, and it's the part tools can't fix |
 | Updated frameworks | NIST has released new versions |
