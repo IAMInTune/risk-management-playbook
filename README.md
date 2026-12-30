@@ -209,11 +209,15 @@ Pick one to organize your program. Borrow from the others when you need them.
 
 | Tool type | Examples | What it's good for |
 | --- | --- | --- |
-| GRC platforms | ZenGRC, Riskonnect | One place for risks, controls and reports |
-| Security monitoring | Splunk, Snowflake | Spotting threats and speeding up response |
+| GRC platforms for smaller teams | Vanta, Drata | Risks, controls and evidence in one place, with a quick start |
+| GRC platforms for larger companies | Optro (formerly AuditBoard), LogicGate, ServiceNow | Custom workflows across audit, risk and compliance |
+| Security monitoring (SIEM) | Splunk, Microsoft Sentinel, Google Security Operations, CrowdStrike | Spotting threats and speeding up response |
+| Security data lakes | Snowflake, Databricks | Keeping and searching large amounts of security data, alongside a detection tool |
 | Dashboards | Power BI, Tableau, Snowsight | Showing trends in a way leaders can use |
 | Team chat | Slack, Microsoft Teams | Quick answers during reviews and incidents |
-| Project tracking | Jira, Trello | Making sure fixes get done |
+| Project tracking | Jira, Asana | Making sure fixes get done |
+
+These are examples, not endorsements. Checked December 2026. Names and features change, so compare a few before you buy.
 
 **Make them work across teams:**
 
@@ -234,7 +238,7 @@ My [risk assessment case study](https://github.com/IAMInTune/risk-assessment-cas
 | A 1 to 5 rating scale and [shared risk terms](RISK_TERMS.md) | Teams need the same numbers and the same words |
 | AI risk | It's now part of most companies' daily work |
 | A guide to reporting culture | I promised it, and it's the part tools can't fix |
-| Updated frameworks | NIST has released new versions |
+| Updated frameworks and tools | NIST has released new versions, and the tools market has moved on |
 
 ## Sources
 
